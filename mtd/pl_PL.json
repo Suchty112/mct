@@ -2991,6 +2991,16 @@
       "id": 168,
       "caption": "Świąteczny kolekcjoner 2026",
       "key": "AWARD_CHRISTMAS_COLLECTION_2026"
+    },
+    {
+      "id": 169,
+      "caption": "Wyzwanie sojuszu grudzień 2026 r.",
+      "key": "AWARD_ALLIANCE_CHALLENGE_DECEMBER_2026"
+    },
+    {
+      "id": 170,
+      "caption": "Nowy Rok 2026",
+      "key": "AWARD_NEWYEAR_2026"
     }
   ],
   "filter_types": [
@@ -6827,6 +6837,30 @@
     {
       "id": 943,
       "caption": "Ciężarówka zablokowana na zalanym podjeździe"
+    },
+    {
+      "id": 944,
+      "caption": "Autobus miejski utknął na torowisku tramwajowym"
+    },
+    {
+      "id": 945,
+      "caption": "Samochód dostawczy zaklinowany pod niskim wiaduktem"
+    },
+    {
+      "id": 946,
+      "caption": "Auto zapadnięte w grząski piasek na plaży"
+    },
+    {
+      "id": 947,
+      "caption": "Samochód osobowy zablokowany na parkingu podziemnym"
+    },
+    {
+      "id": 948,
+      "caption": "Laweta z samochodem sportowym uszkodzona na autostradzie"
+    },
+    {
+      "id": 949,
+      "caption": "Samochód z przyczepą kempingową w poślizgu na oblodzonej drodze"
     }
   ],
   "education_data": [
