@@ -2714,6 +2714,16 @@
       "id": 173,
       "caption": "Julesamler 2026",
       "key": "AWARD_CHRISTMAS_COLLECTION_2026"
+    },
+    {
+      "id": 174,
+      "caption": "Alliancens udfordring december 2026",
+      "key": "AWARD_ALLIANCE_CHALLENGE_DECEMBER_2026"
+    },
+    {
+      "id": 175,
+      "caption": "Nytårs 2026",
+      "key": "AWARD_NEWYEAR_2026"
     }
   ],
   "filter_types": [
@@ -5942,6 +5952,46 @@
     {
       "id": 790,
       "caption": "Ild i vindmølle"
+    },
+    {
+      "id": 791,
+      "caption": "Bil Kørt Fast I Mudder På Mark"
+    },
+    {
+      "id": 792,
+      "caption": "Lastbil Væltet I Rundkørsel"
+    },
+    {
+      "id": 793,
+      "caption": "Campingvogn Sporet Af På Motorvej"
+    },
+    {
+      "id": 794,
+      "caption": "Bil Kørt Ned Gennem Isen På Sø"
+    },
+    {
+      "id": 795,
+      "caption": "Cykelrytter ramt af bildør"
+    },
+    {
+      "id": 796,
+      "caption": "Kajakroer i nød ved havnen"
+    },
+    {
+      "id": 797,
+      "caption": "Drone over lufthavnens område"
+    },
+    {
+      "id": 798,
+      "caption": "Granat fundet i havearbejde"
+    },
+    {
+      "id": 799,
+      "caption": "Mistænkelig pakke fundet ved togstation"
+    },
+    {
+      "id": 800,
+      "caption": "Flaskepost med ukendt pulver fundet på strand"
     }
   ],
   "education_data": [
