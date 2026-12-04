@@ -2586,6 +2586,16 @@
       "id": 159,
       "caption": "クリスマス・コレクター 2026",
       "key": "AWARD_CHRISTMAS_COLLECTION_2026"
+    },
+    {
+      "id": 160,
+      "caption": "アライアンス・チャレンジ 2026年12月",
+      "key": "AWARD_ALLIANCE_CHALLENGE_DECEMBER_2026"
+    },
+    {
+      "id": 161,
+      "caption": "2026 新年",
+      "key": "AWARD_NEWYEAR_2026"
     }
   ],
   "filter_types": [
@@ -5462,6 +5472,30 @@
     {
       "id": 703,
       "caption": "行方不明者の捜索"
+    },
+    {
+      "id": 704,
+      "caption": "雪道でのスリップ立ち往生"
+    },
+    {
+      "id": 705,
+      "caption": "踏切で脱輪した乗用車"
+    },
+    {
+      "id": 706,
+      "caption": "ぬかるんだ農道でトラクターが横転"
+    },
+    {
+      "id": 707,
+      "caption": "バッテリー上がりのバス"
+    },
+    {
+      "id": 708,
+      "caption": "河川敷に転落した軽自動車"
+    },
+    {
+      "id": 709,
+      "caption": "トンネル内での貨物トラック故障"
     }
   ],
   "education_data": [
