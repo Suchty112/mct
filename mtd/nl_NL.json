@@ -3378,6 +3378,16 @@
       "id": 194,
       "caption": "Kerstverzamelaar 2026",
       "key": "AWARD_CHRISTMAS_COLLECTION_2026"
+    },
+    {
+      "id": 195,
+      "caption": "Alliantie Uitdaging December 2026",
+      "key": "AWARD_ALLIANCE_CHALLENGE_DECEMBER_2026"
+    },
+    {
+      "id": 196,
+      "caption": "Nieuw Jaar 2026",
+      "key": "AWARD_NEWYEAR_2026"
     }
   ],
   "filter_types": [
@@ -8510,6 +8520,14 @@
     {
       "id": 1265,
       "caption": "Vrachtwagenbrand op snelweg"
+    },
+    {
+      "id": 1266,
+      "caption": "Glassplinter in oog"
+    },
+    {
+      "id": 1267,
+      "caption": "Brand in hooischuur (Klein)"
     }
   ],
   "education_data": [
