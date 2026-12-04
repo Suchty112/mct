@@ -3599,6 +3599,16 @@
       "id": 160,
       "caption": "Christmas Collector 2026",
       "key": "AWARD_CHRISTMAS_COLLECTION_2026"
+    },
+    {
+      "id": 161,
+      "caption": "Alliance Challenge December 2026",
+      "key": "AWARD_ALLIANCE_CHALLENGE_DECEMBER_2026"
+    },
+    {
+      "id": 162,
+      "caption": "New Year 2026",
+      "key": "AWARD_NEWYEAR_2026"
     }
   ],
   "filter_types": [
@@ -7235,6 +7245,30 @@
     {
       "id": 892,
       "caption": "Ram-raid burglary"
+    },
+    {
+      "id": 893,
+      "caption": "Lorry Shed Load on Slip Road"
+    },
+    {
+      "id": 894,
+      "caption": "Car Stuck in Flooded Underpass"
+    },
+    {
+      "id": 895,
+      "caption": "Caravan Jackknifed on A-Road"
+    },
+    {
+      "id": 896,
+      "caption": "Coach Stuck on Level Crossing Approach"
+    },
+    {
+      "id": 897,
+      "caption": "Car Left on Beach Below Tide Line"
+    },
+    {
+      "id": 898,
+      "caption": "Van Overturned on Roundabout"
     }
   ],
   "education_data": [
