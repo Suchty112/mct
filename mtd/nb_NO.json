@@ -3015,6 +3015,16 @@
       "id": 156,
       "caption": "Julesamleren 2026",
       "key": "AWARD_CHRISTMAS_COLLECTION_2026"
+    },
+    {
+      "id": 157,
+      "caption": "Alliance Challenge desember 2026",
+      "key": "AWARD_ALLIANCE_CHALLENGE_DECEMBER_2026"
+    },
+    {
+      "id": 158,
+      "caption": "Nyttårs 2026",
+      "key": "AWARD_NEWYEAR_2026"
     }
   ],
   "filter_types": [
@@ -6251,6 +6261,30 @@
     {
       "id": 793,
       "caption": "Seilbåt kantret ved moloen"
+    },
+    {
+      "id": 794,
+      "caption": "Campingvogn står på tvers i rundkjøring"
+    },
+    {
+      "id": 795,
+      "caption": "Buss sklidd av veien i snøfokk"
+    },
+    {
+      "id": 796,
+      "caption": "Bil sitter fast i fjæra"
+    },
+    {
+      "id": 797,
+      "caption": "Bil fast i bomstasjon"
+    },
+    {
+      "id": 798,
+      "caption": "Varebil kjørt av veien i skogen"
+    },
+    {
+      "id": 799,
+      "caption": "Veltet søppelbil i boligstrøk"
     }
   ],
   "education_data": [
