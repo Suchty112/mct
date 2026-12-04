@@ -3542,6 +3542,16 @@
       "id": 172,
       "caption": "Christmas Collector 2026",
       "key": "AWARD_CHRISTMAS_COLLECTION_2026"
+    },
+    {
+      "id": 173,
+      "caption": "Alliance Challenge December 2026",
+      "key": "AWARD_ALLIANCE_CHALLENGE_DECEMBER_2026"
+    },
+    {
+      "id": 174,
+      "caption": "New Year 2026",
+      "key": "AWARD_NEWYEAR_2026"
     }
   ],
   "filter_types": [
@@ -8378,6 +8388,30 @@
     {
       "id": 1193,
       "caption": "Stranded Paddleboarder in Offshore Wind"
+    },
+    {
+      "id": 1194,
+      "caption": "Car Stuck in Flooded Underpass"
+    },
+    {
+      "id": 1195,
+      "caption": "Pickup Truck Slides Off Icy Mountain Road"
+    },
+    {
+      "id": 1196,
+      "caption": "Box Truck Wedged Under Low Bridge"
+    },
+    {
+      "id": 1197,
+      "caption": "Car Stuck in Mud at Fairgrounds Parking Field"
+    },
+    {
+      "id": 1198,
+      "caption": "Dump Truck Hits Pothole and Snaps Axle"
+    },
+    {
+      "id": 1199,
+      "caption": "Minivan Slides Into Guardrail During Ice Storm"
     }
   ],
   "education_data": [
