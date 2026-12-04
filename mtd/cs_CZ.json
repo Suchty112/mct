@@ -3195,6 +3195,16 @@
       "id": 172,
       "caption": "Vánoční sběratel 2026",
       "key": "AWARD_CHRISTMAS_COLLECTION_2026"
+    },
+    {
+      "id": 173,
+      "caption": "Alianční výzva prosinec 2026",
+      "key": "AWARD_ALLIANCE_CHALLENGE_DECEMBER_2026"
+    },
+    {
+      "id": 174,
+      "caption": "Novoroční 2026",
+      "key": "AWARD_NEWYEAR_2026"
     }
   ],
   "filter_types": [
@@ -6567,6 +6577,34 @@
     {
       "id": 827,
       "caption": "Požár sušárny prádla v bytovém domě"
+    },
+    {
+      "id": 828,
+      "caption": "Utržení těžního lana"
+    },
+    {
+      "id": 829,
+      "caption": "Paraglidista zachycený na stromě ve svahu"
+    },
+    {
+      "id": 830,
+      "caption": "Zřícení části horské stezky"
+    },
+    {
+      "id": 831,
+      "caption": "Horolezec uvízl ve stěně po setmění"
+    },
+    {
+      "id": 832,
+      "caption": "Převrácená kajak na divoké vodě"
+    },
+    {
+      "id": 833,
+      "caption": "Pes uvízl na ledové kře"
+    },
+    {
+      "id": 834,
+      "caption": "Člun s rybáři se potápí"
     }
   ],
   "education_data": [
