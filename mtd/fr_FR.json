@@ -3657,6 +3657,21 @@
       "id": 169,
       "caption": "Collectionneur de Noël 2026",
       "key": "AWARD_CHRISTMAS_COLLECTION_2026"
+    },
+    {
+      "id": 170,
+      "caption": "Défi de l'Alliance Décembre 2026",
+      "key": "AWARD_ALLIANCE_CHALLENGE_DECEMBER_2026"
+    },
+    {
+      "id": 171,
+      "caption": "7e Anniversaire",
+      "key": "AWARD_SEVEN_YEARS"
+    },
+    {
+      "id": 172,
+      "caption": "Nouvelle Année 2026",
+      "key": "AWARD_NEWYEAR_2026"
     }
   ],
   "filter_types": [
@@ -7601,6 +7616,30 @@
     {
       "id": 969,
       "caption": "Explosion et incendie d'une usine chimique Seveso en zone périurbaine"
+    },
+    {
+      "id": 970,
+      "caption": "Un couvreur coincé dans le chéneau d'un toit"
+    },
+    {
+      "id": 971,
+      "caption": "Incendie dans un parc public petit"
+    },
+    {
+      "id": 972,
+      "caption": "Incendie dans un parc public moyen"
+    },
+    {
+      "id": 973,
+      "caption": "Incendie dans un parc public grand"
+    },
+    {
+      "id": 974,
+      "caption": "Alpiniste suspendu dans une paroi"
+    },
+    {
+      "id": 975,
+      "caption": "Collision entre un train régional (TER) et un poids lourd"
     }
   ],
   "education_data": [
