@@ -2732,6 +2732,16 @@
       "id": 161,
       "caption": "Christmas Collector 2026",
       "key": "AWARD_CHRISTMAS_COLLECTION_2026"
+    },
+    {
+      "id": 162,
+      "caption": "Alliance Challenge December 2026",
+      "key": "AWARD_ALLIANCE_CHALLENGE_DECEMBER_2026"
+    },
+    {
+      "id": 163,
+      "caption": "New Year 2026",
+      "key": "AWARD_NEWYEAR_2026"
     }
   ],
   "filter_types": [
@@ -6280,6 +6290,30 @@
     {
       "id": 871,
       "caption": "Heater blanket fire in flat"
+    },
+    {
+      "id": 872,
+      "caption": "Yacht aground on sandbar"
+    },
+    {
+      "id": 873,
+      "caption": "Jetty piles on fire"
+    },
+    {
+      "id": 874,
+      "caption": "Person overboard at marina"
+    },
+    {
+      "id": 875,
+      "caption": "Jet ski rider missing at dusk"
+    },
+    {
+      "id": 876,
+      "caption": "Stolen runabout from boat ramp"
+    },
+    {
+      "id": 877,
+      "caption": "Kayakers swept out by rip"
     }
   ],
   "education_data": [
