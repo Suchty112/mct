@@ -236,6 +236,11 @@
       "type": "Integer"
     },
     {
+      "key": "patrol_based",
+      "caption": "Kann nur auf Streifenfahrten auftreten",
+      "type": "Unknown"
+    },
+    {
       "key": "only_alliance_mission",
       "caption": "\nSolo come missione dell'alleanza",
       "type": "Boolean"
