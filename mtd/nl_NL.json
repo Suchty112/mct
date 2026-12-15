@@ -3571,7 +3571,7 @@
     },
     {
       "id": 28,
-      "caption": "Brand in landbouwschuur"
+      "caption": "Brand in landbouwschuur (Klein)"
     },
     {
       "id": 29,
@@ -3963,11 +3963,11 @@
     },
     {
       "id": 126,
-      "caption": "Brand in landbouwschuur"
+      "caption": "Brand in landbouwschuur (Middel)"
     },
     {
       "id": 127,
-      "caption": "Brand in landbouwschuur"
+      "caption": "Brand in landbouwschuur (Groot)"
     },
     {
       "id": 128,
@@ -4763,11 +4763,11 @@
     },
     {
       "id": 326,
-      "caption": "Brand in landbouwschuur"
+      "caption": "Brand in landbouwschuur (Grip 1)"
     },
     {
       "id": 327,
-      "caption": "Brand in landbouwschuur"
+      "caption": "Brand in landbouwschuur (Grip 2)"
     },
     {
       "id": 328,
@@ -6295,27 +6295,27 @@
     },
     {
       "id": 709,
-      "caption": "Brand in boerderij"
+      "caption": "Brand in boerderij (Klein)"
     },
     {
       "id": 710,
-      "caption": "Brand in boerderij"
+      "caption": "Brand in boerderij (Middel)"
     },
     {
       "id": 711,
-      "caption": "Brand in boerderij"
+      "caption": "Brand in boerderij (Groot)"
     },
     {
       "id": 712,
-      "caption": "Brand in hooischuur"
+      "caption": "Brand in hooischuur (Middel)"
     },
     {
       "id": 713,
-      "caption": "Brand in hooischuur"
+      "caption": "Brand in hooischuur (Groot)"
     },
     {
       "id": 714,
-      "caption": "Brand in hooischuur"
+      "caption": "Brand in hooischuur (Grip 1)"
     },
     {
       "id": 715,
@@ -8528,6 +8528,26 @@
     {
       "id": 1267,
       "caption": "Brand in hooischuur (Klein)"
+    },
+    {
+      "id": 1268,
+      "caption": "Brand in boerderij (Grip 1)"
+    },
+    {
+      "id": 1269,
+      "caption": "Brand in boerderij (Grip 2)"
+    },
+    {
+      "id": 1270,
+      "caption": "Schoorsteen dreigt van dak te vallen"
+    },
+    {
+      "id": 1271,
+      "caption": "Zonnescherm dreigt los te waaien"
+    },
+    {
+      "id": 1272,
+      "caption": "Dakkapel dreigt van dak te waaien"
     }
   ],
   "education_data": [
