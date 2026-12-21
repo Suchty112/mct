@@ -811,6 +811,101 @@
       "type": "Integer"
     },
     {
+      "key": "mining_value",
+      "caption": null,
+      "type": "Integer"
+    },
+    {
+      "key": "mining_rescue_count",
+      "caption": "Wymagana stacja ratownictwa górniczego",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_command",
+      "caption": "Wymagany wóz bojowy CSRG",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_heavy_rescue",
+      "caption": "Wymagany wóz zawałowy",
+      "type": "Integer"
+    },
+    {
+      "key": "mining_diving_count",
+      "caption": "Wymagana rozbudowa o zespół nurków",
+      "type": "Integer"
+    },
+    {
+      "key": "mining_pump_count",
+      "caption": "Wymagana rozbudowa o zespół ratownictwa wodnego",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_rescue_diver",
+      "caption": "Wymagany samochód nurków górniczych",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_water_rescue",
+      "caption": "Wymagany samochód ratownictwa wodnego",
+      "type": "Integer"
+    },
+    {
+      "key": "mining_high_capacity_pump_count",
+      "caption": "Wymagana pompa wysokowydajna",
+      "type": "Integer"
+    },
+    {
+      "key": "mining_shaft_count",
+      "caption": "Wymagana rozbudowa o ratownictwo szybowe",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_pwr",
+      "caption": "Wymagany przewoźny wyciąg ratowniczy (PWR)",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_alpinist",
+      "caption": "Wymagany samochód zespołu alpinistów",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_logistics",
+      "caption": "Wymagany samochód logistyczny z HDS",
+      "type": "Integer"
+    },
+    {
+      "key": "mining_chemical_pump_count",
+      "caption": "Wymagana pompa do cieczy agresywnych chemicznie",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_chemical_pump",
+      "caption": "Wymagana pompa do cieczy agresywnych chemicznie",
+      "type": "Integer"
+    },
+    {
+      "key": "mining_sludge_pump_count",
+      "caption": "Wymagana pompa szlamowa",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_sludge_pump",
+      "caption": "Wymagana pompa szlamowa",
+      "type": "Integer"
+    },
+    {
+      "key": "mining_coal_count",
+      "caption": "Wymagana rozbudowa dla ratownictwa w kopalniach węgla",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_nitro",
+      "caption": "Wymagany samochód do inertyzacji azotem",
+      "type": "Integer"
+    },
+    {
       "key": "need_boot_chance",
       "caption": null,
       "type": "Integer"
@@ -1206,6 +1301,56 @@
       "type": "Integer"
     },
     {
+      "key": "need_mining_command_chance",
+      "caption": "Prawdopodobieństwo, że wymagany jest wóz bojowy CSRG",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_heavy_rescue_chance",
+      "caption": "Prawdopodobieństwo, że wymagany jest wóz zawałowy",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_logistics_chance",
+      "caption": "Prawdopodobieństwo, że wymagany jest samochód logistyczny z HDS",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_rescue_diver_chance",
+      "caption": "Prawdopodobieństwo, że wymagany jest samochód nurków górniczych",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_water_rescue_chance",
+      "caption": "Prawdopodobieństwo, że wymagany jest samochód ratownictwa",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_nitro_chance",
+      "caption": "Prawdopodobieństwo, że wymagany jest samochód do inertyzacji azotem",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_pwr_chance",
+      "caption": "Prawdopodobieństwo, że wymagany jest przewoźny wyciąg ratowniczy (PWR)",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_alpinist_chance",
+      "caption": "Prawdopodobieństwo, że wymagany jest samochód zespołu alpinistów",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_sludge_pump_chance",
+      "caption": "Prawdopodobieństwo, że wymagana jest pompa szlamowa",
+      "type": "Integer"
+    },
+    {
+      "key": "need_mining_chemical_pump_chance",
+      "caption": "Prawdopodobieństwo, że wymagana jest pompa do cieczy agresywnych chemicznie",
+      "type": "Integer"
+    },
+    {
       "key": "personal_min_thw",
       "caption": null,
       "type": "Integer"
@@ -1505,6 +1650,18 @@
     {
       "id": 67,
       "caption": "Tor kolejowy"
+    },
+    {
+      "id": 68,
+      "caption": "Miejsce wiercenia"
+    },
+    {
+      "id": 69,
+      "caption": "Kamieniołom"
+    },
+    {
+      "id": 70,
+      "caption": "Kopalnia"
     }
   ],
   "available_icons": [
@@ -1558,7 +1715,9 @@
     "cuffs",
     "cruiseship",
     "hiking",
-    "bridge"
+    "bridge",
+    "drillingsite",
+    "gasleak"
   ],
   "building_types": [
     {
@@ -2154,6 +2313,49 @@
         }
       ],
       "generates_mission_types": ["ambulance"]
+    },
+    {
+      "id": 28,
+      "caption": "Stacja ratownictwa górniczego",
+      "key": "BUILDING_TYPE_MINING_RESCUE",
+      "extensions": [
+        {
+          "id": 0,
+          "caption": "Rozbudowa dla ratownictwa w kopalniach węgla"
+        },
+        {
+          "id": 1,
+          "caption": "Rozbudowa o zespół nurków"
+        },
+        {
+          "id": 2,
+          "caption": "Rozbudowa o zespół ratownictwa wodnego"
+        },
+        {
+          "id": 3,
+          "caption": "Rozbudowa o ratownictwo szybowe"
+        }
+      ],
+      "generates_mission_types": ["mining"]
+    },
+    {
+      "id": 29,
+      "caption": "Szkoła ratownictwa górniczego",
+      "key": "BUILDING_TYPE_MINING_RESCUE_SCHOOL",
+      "extensions": [
+        {
+          "id": 0,
+          "caption": "Dodatkowa sala"
+        },
+        {
+          "id": 1,
+          "caption": "Dodatkowa sala"
+        },
+        {
+          "id": 2,
+          "caption": "Dodatkowa sala"
+        }
+      ]
     }
   ],
   "awards": [
@@ -6861,6 +7063,82 @@
     {
       "id": 949,
       "caption": "Samochód z przyczepą kempingową w poślizgu na oblodzonej drodze"
+    },
+    {
+      "id": 950,
+      "caption": "Awaria urządzenia wiertniczego"
+    },
+    {
+      "id": 951,
+      "caption": "Górnicy uwięzieni pod zawałem"
+    },
+    {
+      "id": 952,
+      "caption": "Wyciek metanu"
+    },
+    {
+      "id": 953,
+      "caption": "Niedobór tlenu"
+    },
+    {
+      "id": 954,
+      "caption": "Pożar urządzenia wiertniczego"
+    },
+    {
+      "id": 955,
+      "caption": "Wybuch w kopalni"
+    },
+    {
+      "id": 956,
+      "caption": "Wdarcie wód podziemnych"
+    },
+    {
+      "id": 957,
+      "caption": "Zalanie maszynowni w kopalni"
+    },
+    {
+      "id": 958,
+      "caption": "Upadek osoby do szybu kopalni"
+    },
+    {
+      "id": 959,
+      "caption": "Zerwanie liny wyciągowej"
+    },
+    {
+      "id": 960,
+      "caption": "Wyrzut gazów i skał"
+    },
+    {
+      "id": 961,
+      "caption": "Tąpnięcie w kopalni miedzi"
+    },
+    {
+      "id": 962,
+      "caption": "Siarkowodór w kopalni miedzi"
+    },
+    {
+      "id": 963,
+      "caption": "Pożar maszyny pod ziemią"
+    },
+    {
+      "id": 964,
+      "caption": "Wyciek kwasu siarkowego w hucie"
+    },
+    {
+      "id": 965,
+      "caption": "Ewakuacja górników z szybu"
+    },
+    {
+      "id": 966,
+      "caption": "Zamulenie wyrobiska"
+    },
+    {
+      "id": 967,
+      "caption": "Otwarcie otamowanego rejonu"
+    },
+    {
+      "id": 968,
+      "caption": "Budowa tam przeciwwybuchowych"
     }
   ],
   "education_data": [
@@ -7085,6 +7363,48 @@
       "caption": "Certyfikat ratownictwa jaskiniowego",
       "duration": "432000",
       "education_key": "mountain_cave_rescue"
+    },
+    {
+      "id": 0,
+      "caption": "Certyfikat Ratownictwa Górniczego",
+      "duration": "432000",
+      "education_key": "mining_rescue",
+      "date_start": "2026-12-21 11:00:00 UTC"
+    },
+    {
+      "id": 1,
+      "caption": "Certyfikat Nurka Ratownictwa Górniczego",
+      "duration": "432000",
+      "education_key": "mining_diver",
+      "date_start": "2026-12-21 11:00:00 UTC"
+    },
+    {
+      "id": 2,
+      "caption": "Lekarz pogotowia górniczego",
+      "duration": "432000",
+      "education_key": "mining_ambulance",
+      "date_start": "2026-12-21 11:00:00 UTC"
+    },
+    {
+      "id": 3,
+      "caption": "Chromatografer",
+      "duration": "432000",
+      "education_key": "mining_chromatograph",
+      "date_start": "2026-12-21 11:00:00 UTC"
+    },
+    {
+      "id": 4,
+      "caption": "Operator PWR",
+      "duration": "432000",
+      "education_key": "mining_pwr_operator",
+      "date_start": "2026-12-21 11:00:00 UTC"
+    },
+    {
+      "id": 5,
+      "caption": "Ratownik-alpinista",
+      "duration": "432000",
+      "education_key": "mining_alpinist",
+      "date_start": "2026-12-21 11:00:00 UTC"
     }
   ]
 }
